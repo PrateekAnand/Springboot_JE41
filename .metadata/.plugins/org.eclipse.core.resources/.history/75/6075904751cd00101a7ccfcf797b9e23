@@ -1,0 +1,36 @@
+package com.javaexpress.service;
+
+import org.springframework.beans.factory.annotation.Autowired;
+
+import com.javaexpress.models.Product;
+import com.javaexpress.repository.IProductRepository;
+import com.javaexpress.repository.UserRepository;
+
+public class ProductService implements IProductService {
+
+	@Autowired
+	private IProductRepository productRepository;
+	
+	
+	@Override
+	public Product save(Product product) {
+		return productRepository.save(product);
+	}
+
+	@Override
+	public Product findById(Integer productId) {
+		
+	}
+
+	@Override
+	public Product update(Integer productId, Product product) {
+		
+	}
+
+	@Override
+	public void deletedBy(Integer productId) {
+		
+		
+	}
+
+}

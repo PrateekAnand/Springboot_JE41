@@ -1,0 +1,28 @@
+package com.javaexpress.mapper;
+
+import org.mapstruct.Mapper;
+import org.mapstruct.Mapping;
+import org.mapstruct.Mappings;
+
+import com.javaexpress.dto.UserDto;
+import com.javaexpress.dtos.ProductDto;
+import com.javaexpress.models.Product;
+import com.javaexpress.models.User;
+
+@Mapper(componentModel = "spring")
+public interface ProductMapper {
+	
+	
+	@Mappings{
+	@Mapping(source = "name", target = "pname"),
+	@Mapping(source = "description", target = "pcreateDateTime"),
+	@Mapping(source = "createDateTime", target = "pcreateDateTime"),
+	@Mapping(source = "price", target = "productPrice"),
+	@Mapping(source = "stock", target = "pstock")}
+	ProductDto toDto(Product user);
+	
+	@Mapping(source = "fname", target = "firstName")
+	@Mapping(source = "lname", target = "lastName")
+	@Mapping(source = "emailAddress", target = "email")
+	Product toEntity(ProductDto userDto);
+}

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Copy element &apos;Car.java&apos; to &apos;02-springboot-hello/src/main/java/com.javaexpress&apos;&#x0D;&#x0A;- Original project: &apos;00-spring-framework&apos;&#x0D;&#x0A;- Destination element: &apos;02-springboot-hello/src/main/java/com.javaexpress&apos;&#x0D;&#x0A;- Original element: &apos;com.javaexpress.Car.java&apos;" description="Copy compilation unit" destination="=02-springboot-hello/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.javaexpress" element1="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.javaexpress{Car.java" files="0" flags="589830" folders="0" id="org.eclipse.jdt.ui.copy" policy="org.eclipse.jdt.ui.copyResources" stamp="1764407508146" units="1" version="1.0"/>
+</session>

@@ -1,0 +1,29 @@
+package com.javaexpress.dto;
+
+import org.springframework.data.annotation.Transient;
+
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.Getter;
+import lombok.NoArgsConstructor;
+import lombok.Setter;
+
+@Getter
+@Setter
+@Data
+@AllArgsConstructor
+@NoArgsConstructor
+public class UserDto {
+
+	private Integer userId;
+	private String fname;
+	private String lname;
+	private String emailAddress;
+	
+	@Transient
+	private String phone;
+	
+	
+	
+	
+}

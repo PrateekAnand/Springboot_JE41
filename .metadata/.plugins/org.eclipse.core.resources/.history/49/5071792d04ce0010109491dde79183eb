@@ -1,0 +1,60 @@
+package com.javaexpress.service;
+
+import java.util.Optional;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Service;
+
+import com.javaexpress.models.Product;
+import com.javaexpress.repository.IProductRepository;
+
+import lombok.extern.slf4j.Slf4j;
+
+@Service
+@Slf4j
+public class ProductServiceImpl implements IProductService {
+
+	@Autowired
+	private IProductRepository productRepository;
+	
+	@Override
+	public Product save(Product product) {
+		log.info("ProductServiceImpl :: save started for {}", product.getName());
+		return productRepository.save(product);
+	}
+
+	@Override
+	public Product findById(Integer productId) {
+		log.info("ProductServiceImpl :: findById started for {}", productId);
+		Optional<Product> optional=productRepository.findById(productId);
+		if(optional.isPresent()) {
+			return optional.get();
+		}else {
+			throw new RuntimeException("Product Not Found in DB");
+		}
+	}
+
+	@Override
+	public Product update(Integer productId, Product product) {
+		log.info("ProductServiceImpl :: update started for {} {}", );
+		Product productInStock = findById(productId);
+		
+		productInStock.setName(product.getName());
+		productInStock.setPrice(product.getPrice());
+		productInStock.setStock(product.getStock());
+		productInStock.setDescription(product.getDescription());
+		productInStock.setCreateDateTime(product.getCreateDateTime());
+		
+		productRepository.save(productInStock); // updating the record in db
+		
+		return productInStock;
+	}
+
+	@Override
+	public void deletedById(Integer productId) {
+		log.info("ProductServiceImpl :: deleteById started for {}", );
+		productRepository.deleteById(productId);
+		
+	}
+
+}

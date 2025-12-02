@@ -1,0 +1,53 @@
+package com.javaexpress.service;
+
+import java.util.Optional;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Service;
+
+import com.javaexpress.models.Product;
+import com.javaexpress.repository.IProductRepository;
+
+@Service
+public class ProductServiceImpl implements IProductService {
+
+	@Autowired
+	private IProductRepository productRepository;
+	
+	@Override
+	public Product save(Product product) {
+		return productRepository.save(product);
+	}
+
+	@Override
+	public Product findById(Integer productId) {
+		Optional<Product> optional=productRepository.findById(productId);
+		if(optional.isPresent()) {
+			return optional.get();
+		}else {
+			throw new RuntimeException("Product Not Found in DB");
+		}
+	}
+
+	@Override
+	public Product update(Integer productId, Product product) {
+		Product productInStock = findById(productId);
+		
+		productInStock.setName(product.getName());
+		productInStock.setPrice(product.getPrice());
+		productInStock.setStock(product.getStock());
+		productInStock.setDescription(product.getDescription());
+		productInStock.setCreateDateTime(product.getCreateDateTime());
+		
+		productRepository.save(productInStock); // updating the record in db
+		
+		return productInStock;
+	}
+
+	@Override
+	public void deletedById(Integer productId) {
+		productRepository.deleteById(productId);
+		
+	}
+
+}

@@ -1,0 +1,20 @@
+package com.javaexpress.mapper;
+
+import org.mapstruct.Mapper;
+import org.mapstruct.Mapping;
+import org.mapstruct.Mappings;
+
+import com.javaexpress.dto.UserDto;
+import com.javaexpress.models.User;
+
+@Mapper(componentModel = "spring")
+public interface UserMapper {
+
+	UserDto toDto(User user);
+	
+	@Mapping(source = "fname", target = "firstName")
+	@Mapping(source = "fname", target = "firstName")
+	@Mapping(source = "fname", target = "firstName")
+	@Mapping(source = "fname", target = "firstName")
+	User toEntity(UserDto userDto);
+}

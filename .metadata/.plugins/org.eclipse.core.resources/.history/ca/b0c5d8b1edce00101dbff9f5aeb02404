@@ -1,0 +1,4 @@
+spring.application.name=08-springboot-rest-consumer
+
+server.port=9091
+

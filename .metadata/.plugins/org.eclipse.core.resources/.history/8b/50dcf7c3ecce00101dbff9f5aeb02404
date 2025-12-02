@@ -1,0 +1,9 @@
+package com.javaexpress.controller;
+
+import org.springframework.web.bind.annotation.RestController;
+
+@RestController
+@RequestMapping("/api/consumer/user")
+public class UserConsumerController {
+
+}

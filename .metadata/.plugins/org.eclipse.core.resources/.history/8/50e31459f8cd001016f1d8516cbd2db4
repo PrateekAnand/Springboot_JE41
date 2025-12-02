@@ -1,0 +1,12 @@
+package com.javaexpress.service;
+
+import com.javaexpress.dto.UserDto;
+import com.javaexpress.models.User;
+
+public interface IUserService {
+
+	User save(UserDto user);
+	User findById(Integer userId);
+	User update(Integer userId,UserDto userDto);
+	void deletedBy(Integer userId);
+}

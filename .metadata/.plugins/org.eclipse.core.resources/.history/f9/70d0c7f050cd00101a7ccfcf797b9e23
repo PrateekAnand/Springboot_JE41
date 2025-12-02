@@ -1,0 +1,31 @@
+package com.javaexpress.service;
+
+import com.javaexpress.models.Product;
+
+public class ProductService implements IProductService {
+
+	@Override
+	public Product save(Product product) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public Product findById(Integer productId) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public Product update(Integer productId, Product product) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public void deletedBy(Integer productId) {
+		// TODO Auto-generated method stub
+		
+	}
+
+}

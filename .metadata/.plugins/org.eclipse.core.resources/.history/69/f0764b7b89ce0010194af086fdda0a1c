@@ -1,0 +1,24 @@
+package com.javaexpress.exception;
+
+
+import org.springframework.web.bind.annotation.ExceptionHandler;
+import org.springframework.web.bind.annotation.RestControllerAdvice;
+
+import lombok.extern.slf4j.Slf4j;
+
+@Slf4j
+@RestControllerAdvice
+public class GlobalExceptionHandler {
+	
+	@ExceptionHandler(UserNotFoundException.class)
+	public void handleException(UserNotFoundException ex) {
+		log.error("User Not Found Exception {}",ex.getMessage());
+	}
+	
+	@ExceptionHandler(Exception.class)
+	public void handleException(Exception ex) {
+		log.error("Internal Server Error {} Exception");
+	}
+}
+
+

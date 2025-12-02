@@ -1,0 +1,12 @@
+package com.javaexpress.service;
+
+import com.javaexpress.models.Product;
+
+public interface IProductService {
+	
+	Product save(Product product);
+	Product findById(Integer productId);
+	Product update(Integer productId,Product product);
+	void deletedById(Integer productId);
+
+}

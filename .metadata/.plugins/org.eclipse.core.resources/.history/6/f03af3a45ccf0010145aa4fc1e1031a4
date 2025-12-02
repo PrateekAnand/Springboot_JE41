@@ -1,0 +1,7 @@
+spring.application.name=08-springboot-rest-consumer
+
+server.port=9091
+
+user.endpoint=http://localhost:9090/api/users
+
+user.endpointget_put=http://localhost:9090/api/users

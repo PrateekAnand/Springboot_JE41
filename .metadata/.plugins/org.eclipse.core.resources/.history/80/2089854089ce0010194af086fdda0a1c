@@ -1,0 +1,5 @@
+package com.javaexpress.exception;
+
+public class GlobalExceptionHandler {
+
+}

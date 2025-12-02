@@ -1,0 +1,20 @@
+package com.javaexpress;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.context.annotation.ComponentScan;
+
+@SpringBootApplication
+@ComponentScan(basePackages = {"com","test.bhaskar"})
+public class Application {
+
+	public static void main(String[] args) {
+		ConfigurableApplicationContext context = SpringApplication.run(Application.class, args);
+		RestTemplate template = context.getBean(RestTemplate.class);
+		System.out.println(template);
+		
+		RestTemplate template1 = context.getBean(RestTemplate.class);
+		System.out.println(template1);
+	}
+
+}

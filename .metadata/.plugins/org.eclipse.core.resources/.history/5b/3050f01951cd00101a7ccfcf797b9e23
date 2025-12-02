@@ -1,0 +1,28 @@
+package com.javaexpress.service;
+
+import com.javaexpress.models.Product;
+
+public class ProductService implements IProductService {
+
+	@Override
+	public Product save(Product product) {
+		
+	}
+
+	@Override
+	public Product findById(Integer productId) {
+		
+	}
+
+	@Override
+	public Product update(Integer productId, Product product) {
+		
+	}
+
+	@Override
+	public void deletedBy(Integer productId) {
+		
+		
+	}
+
+}

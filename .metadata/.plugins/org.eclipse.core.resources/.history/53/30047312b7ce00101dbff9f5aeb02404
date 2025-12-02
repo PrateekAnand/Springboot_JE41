@@ -1,0 +1,11 @@
+spring.application.name=07-springboot-rest-mapstruts-exception
+server.port=9090
+
+spring.datasource.url=jdbc:mysql://localhost:3306/userms?createDatabaseIfNotExist=true
+spring.datasource.username=root
+spring.datasource.password=root
+
+spring.jpa.hibernate.ddl-auto=update
+#production - validate
+spring.jpa.show-sql=true
+

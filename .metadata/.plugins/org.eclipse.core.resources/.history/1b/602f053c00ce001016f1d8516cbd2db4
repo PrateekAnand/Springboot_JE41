@@ -1,0 +1,12 @@
+package com.javaexpress.mapper;
+
+import org.mapstruct.Mapper;
+
+import com.javaexpress.dto.UserDto;
+import com.javaexpress.models.User;
+
+@Mapper(componentModel = "spring")
+public class UserMapper {
+
+	UserDto toDto(User user)
+}
